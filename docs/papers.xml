@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Coupled Variational DA — New Papers</title>
+    <link>https://rinstopeng.github.io/research-literature-rss/</link>
+    <description>Daily metadata discovery; relevance is automatically screened, not peer-reviewed.</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Sun, 27 Dec 2026 04:36:15 +0000</lastBuildDate>
+    <item>
+      <title>MARINADE v1.0.0: Variational data assimilation and parameter estimation of biogeochemical models with the framework for MARINe Auto-Differentiable Ecosystem models</title>
+      <link>https://doi.org/10.5194/egusphere-2026-6849</link>
+      <guid isPermaLink="false">doi:10.5194/egusphere-2026-6849</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>Abstract. Marine ecosystem models describe complex biogeochemical (BGC) interactions with many free parameters, and their behavior reflects a multifaceted nonlinear interplay between physical and BGC processes. The inverse problem of fitting the model parameters to system observations requires either laborious manual experimentation or automated methods. Variational approaches are a powerful and efficient class of automated methods, but require differentiable models with computable derivatives of outputs with respect to initial states and parameters. Manually implementing adjoint models in high-performance languages requires extensive work and is prone to errors. Alternatively, models implemented in differentiable programming environments such as PyTorch provide model derivatives by automatic differentiation. To support this recent line of work, we introduce MARINADE, a modular framework for MARINe Auto-Differentiable Ecosystem models in PyTorch. It includes efficient differentiable advection and diffusion operators based on GOTM routines, supporting a range of numerical schemes. It also includes a simple NPZD pelagic model as well as the lower trophic level models ERGOM and ECOSMO
+Source: Crossref; DOI: 10.5194/egusphere-2026-6849</description>
+    </item>
+    <item>
+      <title>Data Assimilation: Time-Dependent Inverse Problems and Prediction</title>
+      <link>https://doi.org/10.1017/9781009552424.013</link>
+      <guid isPermaLink="false">doi:10.1017/9781009552424.013</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>
+Source: Inverse Theory; DOI: 10.1017/9781009552424.013</description>
+    </item>
+    <item>
+      <title>A Self-Contained Euler-Newton-Krylov Framework for High-Dimensional Neutral Pantograph Systems</title>
+      <link>https://doi.org/10.11648/j.ajam.20261406.14</link>
+      <guid isPermaLink="false">doi:10.11648/j.ajam.20261406.14</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>We introduce a self-contained numerical framework for high-dimensional systems of neutral pantograph delay differential equations, in which both the unknown and its derivative appear with proportional delayed arguments. The framework rests on three ingredients that have not been combined before in this setting. First, the approximate solution is expanded in the Euler polynomial basis, and the lower-triangular change-of-basis matrix is inverted in closed form using the Baliarsingh–Dutta formula; this eliminates the numerical inversion that contaminates conventional operational-matrix methods and keeps the block operational matrices at machine accuracy in quadratic complexity in the polynomial degree. Second, the neutral structure is preserved exactly: the derivative terms are represented through the explicit differentiation matrix of the Euler basis, with no numerical differentiation, so the spectral rate survives even in the stiff regime. Third, the resulting nonlinear algebraic system is solved by a matrix-free Newton–Krylov iteration with GMRES as the inner linear solver, so that the full Jacobian is never formed explicitly and the cost per Newton step scales quadratically rather
+Source: American Journal of Applied Mathematics; DOI: 10.11648/j.ajam.20261406.14</description>
+    </item>
+    <item>
+      <title>A Parallel Multiphysics Coupled Electromagnetic FEM-BEM Solver for Radome-Enclosed Antenna Systems on Hypersonic Flight Vehicles</title>
+      <link>https://doi.org/10.1109/jmmct.2026.3758216</link>
+      <guid isPermaLink="false">doi:10.1109/jmmct.2026.3758216</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>
+Source: IEEE Journal on Multiscale and Multiphysics Computational Techniques; DOI: 10.1109/jmmct.2026.3758216</description>
+    </item>
+    <item>
+      <title>Multiphysics Bianisotropy in Wave-Diffusion Metamaterials</title>
+      <link>https://doi.org/10.1103/5wrg-sq8s</link>
+      <guid isPermaLink="false">doi:10.1103/5wrg-sq8s</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>Many physical systems, including thermoelastic solids, ionic conductors, and piezoelectric semiconductors, exhibit coupled wave-diffusion dynamics in which propagating fields interact with dissipative transport. Using homogenization, we show that microscopic asymmetries generate macroscopic cross-couplings beyond these conventional interactions. In thermoelastic media, these couplings enable mechanically driven temperature oscillations at zero macroscopic strain and produce directional asymmetries in thermomechanical responses, suggesting ways to manipulate coupled signals through microstructural design.
+Source: Physical Review Letters; DOI: 10.1103/5wrg-sq8s</description>
+    </item>
+    <item>
+      <title>Memory-dependent multiphysics transport: a fractional analytical and deep ResNet framework</title>
+      <link>https://doi.org/10.3389/fphy.2026.1984976</link>
+      <guid isPermaLink="false">doi:10.3389/fphy.2026.1984976</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>Viscoelastic hybrid nanofluids exhibit complex momentum, heat, and mass transfer characteristics because of the presence of fluid memory, magnetic effects, porosity, and nanoparticle movement. Thus, proper modeling of such systems needs incorporation of both viscoelastic relaxation-retardation and nonlocal memory effects. Integer order models do not have sufficient flexibility in describing hereditary transport behavior and, on top of it, the repetitive evaluation of fractional solutions may be computationally demanding. Formulation of a YAC fractional Oldroyd-B model of a blood-based hybrid nanofluid composed of single-walled and multi-walled carbon nanotubes along with magnetic and porosity effects, thermal radiation, heat generation, Brownian diffusion, thermophoresis, chemical reaction, activation energy, and thermal and solutal buoyancy effects is carried out. Analytic solutions of the coupled momentum, energy, and concentration equations under the considered set of effects are obtained using the Laplace transform method. Datasets of the velocity, temperature, and concentration solutions are generated separately for Deep ResNet predictions. Parametric study reveals that the fr
+Source: Frontiers in Physics; DOI: 10.3389/fphy.2026.1984976</description>
+    </item>
+    <item>
+      <title>Deterministic Optimization of Solid-Core-to-Hollow-Core Fiber Interconnections: Coupled Multiphysics Modeling</title>
+      <link>https://doi.org/10.3390/photonics13121215</link>
+      <guid isPermaLink="false">doi:10.3390/photonics13121215</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>Integrating hollow-core fibers (HCFs) into optical networks dominated by standard solid-core single-mode fibers (SSMF) is hindered by severe mode-field diameter and microstructural mismatches. Conventional arc fusion splicing triggers uncontrolled viscous collapse of fragile silica capillaries above 1600 °C, causing high insertion losses (IL), strong Fresnel back-reflections (return loss, RL≈17 dB), and parasitic higher-order mode (HOM) excitation. This study presents a physics-based in silico digital twin framework for automated synthesis and multiobjective optimization of SSMF–HCF interconnections. The methodology couples finite element modeling of creeping Stokes flow with Cahn–Hilliard phase fields and Vogel–Fulcher–Tammann viscosity scaling, finite-difference wave propagation using equivalent step-index (ESI) homogenization, paraxial geometric-slope ABCD ray-transfer propagation, and variance-based Sobol and Monte Carlo tolerance modeling. A three-objective Non-dominated Sorting Genetic Algorithm II (NSGA-II) simultaneously optimizes IL, RL, and mode power ratio (MPR) across hybrid topologies combining adiabatic tapering, graded-index (GRIN) microlenses, and angled physical co
+Source: Photonics; DOI: 10.3390/photonics13121215</description>
+    </item>
+    <item>
+      <title>A Robotic Simulation Sandbox for Long-Horizon Manipulation: Gated Memory, Skill Evolution, and a Multiphysics Data Loop</title>
+      <link>https://doi.org/10.21203/rs.3.rs-12112703/v1</link>
+      <guid isPermaLink="false">doi:10.21203/rs.3.rs-12112703/v1</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>Abstract Simulation provides both training data and a workspace for diagnosing failures and developing manipulation skills. Yet inconsistent state semantics across reconstruction, task orchestration, and skill updates can prevent local successes from producing reliable long-horizon behavior. This paper presents an evidence-centered simulation sandbox that connects real-to-simulation reconstruction, robot-use agents, gated memory, skill evolution, and policy distillation through coupled data and skill loops. Explicit skill contracts distinguish execution termination, progress commitment, and version release. A three-valued gate combines data validity, physical conditions, and visual confirmation; a dependency graph tracks the validity of verified milestones; and paired non-inferiority testing on independent confirmation data governs candidate release. The analysis characterizes the effects of unknown verdicts and completion base rates, correlated verification errors, and cumulative false-commitment risk across bounded decision opportunities. A conceptual precision-insertion case connects positional error budgets, simplified tilt geometry, contact control, and bounded recovery. Toget
+Source: Crossref; DOI: 10.21203/rs.3.rs-12112703/v1</description>
+    </item>
+    <item>
+      <title>Research on continuous-energy nuclear data assimilation methods and its application on China Experimental Fast Reactor (CEFR)</title>
+      <link>https://doi.org/10.1016/j.pnucene.2026.106666</link>
+      <guid isPermaLink="false">doi:10.1016/j.pnucene.2026.106666</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>
+Source: Progress in Nuclear Energy; DOI: 10.1016/j.pnucene.2026.106666</description>
+    </item>
+    <item>
+      <title>Hyper-reduction-based data assimilation for nuclear reactor core flux monitoring under complex measurement scenarios: implementation and adaptive tuning</title>
+      <link>https://doi.org/10.1016/j.ress.2026.113126</link>
+      <guid isPermaLink="false">doi:10.1016/j.ress.2026.113126</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>
+Source: Reliability Engineering &amp;amp; System Safety; DOI: 10.1016/j.ress.2026.113126</description>
+    </item>
+    <item>
+      <title>Neutronic assessment of reactivity control strategies in fast-spectrum Dual Fluid Reactor</title>
+      <link>https://doi.org/10.1016/j.anucene.2026.112759</link>
+      <guid isPermaLink="false">doi:10.1016/j.anucene.2026.112759</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>
+Source: Annals of Nuclear Energy; DOI: 10.1016/j.anucene.2026.112759</description>
+    </item>
+    <item>
+      <title>Metal foam flow field in solid oxide electrolysis cells coupled with methane oxidation: A 3D fully coupled multiphysics analysis</title>
+      <link>https://doi.org/10.1016/j.enconman.2026.122250</link>
+      <guid isPermaLink="false">doi:10.1016/j.enconman.2026.122250</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>
+Source: Energy Conversion and Management; DOI: 10.1016/j.enconman.2026.122250</description>
+    </item>
+    <item>
+      <title>Distinguishing crack growth from strain-induced electrical conductivity variations in direct current potential drop measurements through coupled multiphysics simulations</title>
+      <link>https://doi.org/10.1016/j.engfracmech.2026.112840</link>
+      <guid isPermaLink="false">doi:10.1016/j.engfracmech.2026.112840</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>
+Source: Engineering Fracture Mechanics; DOI: 10.1016/j.engfracmech.2026.112840</description>
+    </item>
+    <item>
+      <title>Multiphysics coupled thermal-to-electric performance analysis of a Stirling-type heat pipe reactor system</title>
+      <link>https://doi.org/10.1016/j.anucene.2026.112814</link>
+      <guid isPermaLink="false">doi:10.1016/j.anucene.2026.112814</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>
+Source: Annals of Nuclear Energy; DOI: 10.1016/j.anucene.2026.112814</description>
+    </item>
+    <item>
+      <title>Multiphysics coupled simulation of spontaneous combustion hazard zones in goaf based on three-dimensional void fraction reconstruction</title>
+      <link>https://doi.org/10.1016/j.fuel.2026.140054</link>
+      <guid isPermaLink="false">doi:10.1016/j.fuel.2026.140054</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>
+Source: Fuel; DOI: 10.1016/j.fuel.2026.140054</description>
+    </item>
+    <item>
+      <title>Nonlinear detection and multiphysics simulation of stress-corrosion coupled damage in steel structures</title>
+      <link>https://doi.org/10.1080/10589759.2026.2774339</link>
+      <guid isPermaLink="false">doi:10.1080/10589759.2026.2774339</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>
+Source: Nondestructive Testing and Evaluation; DOI: 10.1080/10589759.2026.2774339</description>
+    </item>
+    <item>
+      <title>Three-dimensional multiphysics coupled analysis for large recession ablation of blunt bodies</title>
+      <link>https://doi.org/10.1016/j.ijthermalsci.2026.111534</link>
+      <guid isPermaLink="false">doi:10.1016/j.ijthermalsci.2026.111534</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>
+Source: International Journal of Thermal Sciences; DOI: 10.1016/j.ijthermalsci.2026.111534</description>
+    </item>
+    <item>
+      <title>Multiphysics coupled analysis and reliability-aware acoustic–vibration Mamba–MoE fusion for fine-grained leakage-aperture identification in buried water pipelines</title>
+      <link>https://doi.org/10.1016/j.ymssp.2026.115435</link>
+      <guid isPermaLink="false">doi:10.1016/j.ymssp.2026.115435</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>
+Source: Mechanical Systems and Signal Processing; DOI: 10.1016/j.ymssp.2026.115435</description>
+    </item>
+    <item>
+      <title>Coupled Multiphysics Modeling of Hydrogen-Rich Direct-Reduction Shaft Furnaces with Bayesian Optimization of Furnace-Specific Parameters</title>
+      <link>https://doi.org/10.1016/j.ijhydene.2026.159245</link>
+      <guid isPermaLink="false">doi:10.1016/j.ijhydene.2026.159245</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>
+Source: International Journal of Hydrogen Energy; DOI: 10.1016/j.ijhydene.2026.159245</description>
+    </item>
+    <item>
+      <title>Multiphysics-coupled digital twin modeling and virtual-real consistency updating method for aerospace electromechanical servo mechanisms</title>
+      <link>https://doi.org/10.1016/j.ast.2026.113954</link>
+      <guid isPermaLink="false">doi:10.1016/j.ast.2026.113954</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>
+Source: Aerospace Science and Technology; DOI: 10.1016/j.ast.2026.113954</description>
+    </item>
+    <item>
+      <title>Multiphysics analysis of ultrasound-assisted frying in surimi balls: coupled heat transfer, moisture migration, pore evolution and oil uptake</title>
+      <link>https://doi.org/10.1016/j.foodchem.2026.151850</link>
+      <guid isPermaLink="false">doi:10.1016/j.foodchem.2026.151850</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>
+Source: Food Chemistry; DOI: 10.1016/j.foodchem.2026.151850</description>
+    </item>
+    <item>
+      <title>Multiphysics-guided design of black phosphorus–carbon anodes through coupled transport, alloying, and chemo-mechanical evolution</title>
+      <link>https://doi.org/10.1016/j.nxmate.2026.104029</link>
+      <guid isPermaLink="false">doi:10.1016/j.nxmate.2026.104029</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>
+Source: Next Materials; DOI: 10.1016/j.nxmate.2026.104029</description>
+    </item>
+    <item>
+      <title>Gas chamber expansion mechanisms during multi-component thermal fluid injection in heavy oil reservoirs: a multiphysics coupled numerical simulation study</title>
+      <link>https://doi.org/10.1016/j.fuel.2026.140598</link>
+      <guid isPermaLink="false">doi:10.1016/j.fuel.2026.140598</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>
+Source: Fuel; DOI: 10.1016/j.fuel.2026.140598</description>
+    </item>
+    <item>
+      <title>Coupled design of a bamboo-shaped cathode flow field and hybrid-porosity gas diffusion layer for enhanced performance and multiphysics transport in open-cathode PEMFCs</title>
+      <link>https://doi.org/10.1016/j.fuel.2026.141692</link>
+      <guid isPermaLink="false">doi:10.1016/j.fuel.2026.141692</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>
+Source: Fuel; DOI: 10.1016/j.fuel.2026.141692</description>
+    </item>
+    <item>
+      <title>A multiphysics phase field model for coupled diffusion–deformation–fracture in multiphase electrodes based on two-scale asymptotic analysis</title>
+      <link>https://doi.org/10.1016/j.ijsolstr.2026.114480</link>
+      <guid isPermaLink="false">doi:10.1016/j.ijsolstr.2026.114480</guid>
+      <pubDate>Sun, 27 Dec 2026 04:33:44 +0000</pubDate>
+      <description>
+Source: International Journal of Solids and Structures; DOI: 10.1016/j.ijsolstr.2026.114480</description>
+    </item>
+  </channel>
+</rss>

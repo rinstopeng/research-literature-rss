@@ -1,0 +1,504 @@
+[
+  {
+    "id": "doi:10.5194/egusphere-2026-6849",
+    "doi": "10.5194/egusphere-2026-6849",
+    "arxiv_id": "",
+    "title": "MARINADE v1.0.0: Variational data assimilation and parameter estimation of biogeochemical models with the framework for MARINe Auto-Differentiable Ecosystem models",
+    "authors": [
+      "Pauleo R. Nimtz",
+      "Vadim Zinchenko",
+      "Kubilay T. Demir",
+      "Anthony Frion",
+      "Ute Daewel",
+      "David S. Greenberg"
+    ],
+    "abstract": "Abstract. Marine ecosystem models describe complex biogeochemical (BGC) interactions with many free parameters, and their behavior reflects a multifaceted nonlinear interplay between physical and BGC processes. The inverse problem of fitting the model parameters to system observations requires either laborious manual experimentation or automated methods. Variational approaches are a powerful and efficient class of automated methods, but require differentiable models with computable derivatives of outputs with respect to initial states and parameters. Manually implementing adjoint models in high-performance languages requires extensive work and is prone to errors. Alternatively, models implemented in differentiable programming environments such as PyTorch provide model derivatives by automatic differentiation. To support this recent line of work, we introduce MARINADE, a modular framework for MARINe Auto-Differentiable Ecosystem models in PyTorch. It includes efficient differentiable advection and diffusion operators based on GOTM routines, supporting a range of numerical schemes. It also includes a simple NPZD pelagic model as well as the lower trophic level models ERGOM and ECOSMO II, and it can easily be extended to further models. Using MARINADE, we evaluate state and parameter estimation errors depending on observation densities and noise levels in a range of observing system simulation experiments.",
+    "url": "https://doi.org/10.5194/egusphere-2026-6849",
+    "source": "Crossref",
+    "published": "2026-12-08T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 10
+  },
+  {
+    "id": "doi:10.1017/9781009552424.013",
+    "doi": "10.1017/9781009552424.013",
+    "arxiv_id": "",
+    "title": "Data Assimilation: Time-Dependent Inverse Problems and Prediction",
+    "authors": [],
+    "abstract": "",
+    "url": "https://doi.org/10.1017/9781009552424.013",
+    "source": "Inverse Theory",
+    "published": "2026-12-31T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 3
+  },
+  {
+    "id": "doi:10.11648/j.ajam.20261406.14",
+    "doi": "10.11648/j.ajam.20261406.14",
+    "arxiv_id": "",
+    "title": "A Self-Contained Euler-Newton-Krylov Framework for High-Dimensional Neutral Pantograph Systems",
+    "authors": [
+      "Fatemeh Sharafi",
+      "Behrooz Basirat"
+    ],
+    "abstract": "We introduce a self-contained numerical framework for high-dimensional systems of neutral pantograph delay differential equations, in which both the unknown and its derivative appear with proportional delayed arguments. The framework rests on three ingredients that have not been combined before in this setting. First, the approximate solution is expanded in the Euler polynomial basis, and the lower-triangular change-of-basis matrix is inverted in closed form using the Baliarsingh–Dutta formula; this eliminates the numerical inversion that contaminates conventional operational-matrix methods and keeps the block operational matrices at machine accuracy in quadratic complexity in the polynomial degree. Second, the neutral structure is preserved exactly: the derivative terms are represented through the explicit differentiation matrix of the Euler basis, with no numerical differentiation, so the spectral rate survives even in the stiff regime. Third, the resulting nonlinear algebraic system is solved by a matrix-free Newton–Krylov iteration with GMRES as the inner linear solver, so that the full Jacobian is never formed explicitly and the cost per Newton step scales quadratically rather than cubically. We prove four theorems that together establish the theoretical foundation of the framework: a consistency estimate, a stability estimate with explicit constants, a spectral convergence theorem for systems of neutral type, and a polynomial bound on the condition number. The stability proof introduces a matrix inequality that captures the interaction between delay and neutral terms, which is new in the neutral pantograph literature. The framework is validated on the classical neutral pantograph benchmark, where it is compared with a recent multi-step method. The results establish the proposed framework as a self-contained, scalable, and provably convergent tool for high-dimensional neutral pantograph systems.",
+    "url": "https://doi.org/10.11648/j.ajam.20261406.14",
+    "source": "American Journal of Applied Mathematics",
+    "published": "2026-12-15T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 5
+  },
+  {
+    "id": "doi:10.1109/jmmct.2026.3758216",
+    "doi": "10.1109/jmmct.2026.3758216",
+    "arxiv_id": "",
+    "title": "A Parallel Multiphysics Coupled Electromagnetic FEM-BEM Solver for Radome-Enclosed Antenna Systems on Hypersonic Flight Vehicles",
+    "authors": [
+      "Junjie Wang",
+      "Jiawei Zhao",
+      "Sheng Zuo",
+      "Xunwang Zhao",
+      "Zhongchao Lin",
+      "Yu Zhang",
+      "Yixuan Zhang"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1109/jmmct.2026.3758216",
+    "source": "IEEE Journal on Multiscale and Multiphysics Computational Techniques",
+    "published": "2027-01-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 3
+  },
+  {
+    "id": "doi:10.1103/5wrg-sq8s",
+    "doi": "10.1103/5wrg-sq8s",
+    "arxiv_id": "",
+    "title": "Multiphysics Bianisotropy in Wave-Diffusion Metamaterials",
+    "authors": [
+      "Gal Shmuel",
+      "John R. Willis"
+    ],
+    "abstract": "Many physical systems, including thermoelastic solids, ionic conductors, and piezoelectric semiconductors, exhibit coupled wave-diffusion dynamics in which propagating fields interact with dissipative transport. Using homogenization, we show that microscopic asymmetries generate macroscopic cross-couplings beyond these conventional interactions. In thermoelastic media, these couplings enable mechanically driven temperature oscillations at zero macroscopic strain and produce directional asymmetries in thermomechanical responses, suggesting ways to manipulate coupled signals through microstructural design.",
+    "url": "https://doi.org/10.1103/5wrg-sq8s",
+    "source": "Physical Review Letters",
+    "published": "2026-12-16T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 3
+  },
+  {
+    "id": "doi:10.3389/fphy.2026.1984976",
+    "doi": "10.3389/fphy.2026.1984976",
+    "arxiv_id": "",
+    "title": "Memory-dependent multiphysics transport: a fractional analytical and deep ResNet framework",
+    "authors": [
+      "Yogesh K.",
+      "Tamizharasi R."
+    ],
+    "abstract": "Viscoelastic hybrid nanofluids exhibit complex momentum, heat, and mass transfer characteristics because of the presence of fluid memory, magnetic effects, porosity, and nanoparticle movement. Thus, proper modeling of such systems needs incorporation of both viscoelastic relaxation-retardation and nonlocal memory effects. Integer order models do not have sufficient flexibility in describing hereditary transport behavior and, on top of it, the repetitive evaluation of fractional solutions may be computationally demanding. Formulation of a YAC fractional Oldroyd-B model of a blood-based hybrid nanofluid composed of single-walled and multi-walled carbon nanotubes along with magnetic and porosity effects, thermal radiation, heat generation, Brownian diffusion, thermophoresis, chemical reaction, activation energy, and thermal and solutal buoyancy effects is carried out. Analytic solutions of the coupled momentum, energy, and concentration equations under the considered set of effects are obtained using the Laplace transform method. Datasets of the velocity, temperature, and concentration solutions are generated separately for Deep ResNet predictions. Parametric study reveals that the fractional parameter plays a significant role in affecting the transport behavior, while the relaxation and retardation parameters influence significantly the velocity profile. The magnetic and porosity effects control the momentum transport, while the thermal and solutal Grashof numbers influence the velocity through buoyancy effects. Deep ResNet surrogates reproduce the analytic solutions on held-out points with coefficients of determination above 0.999, as assessed by error metrics, regression, residual and two- and three-dimensional plots.",
+    "url": "https://doi.org/10.3389/fphy.2026.1984976",
+    "source": "Frontiers in Physics",
+    "published": "2026-12-11T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 3
+  },
+  {
+    "id": "doi:10.3390/photonics13121215",
+    "doi": "10.3390/photonics13121215",
+    "arxiv_id": "",
+    "title": "Deterministic Optimization of Solid-Core-to-Hollow-Core Fiber Interconnections: Coupled Multiphysics Modeling",
+    "authors": [
+      "Damian Kołtek",
+      "Zbigniew Zakrzewski"
+    ],
+    "abstract": "Integrating hollow-core fibers (HCFs) into optical networks dominated by standard solid-core single-mode fibers (SSMF) is hindered by severe mode-field diameter and microstructural mismatches. Conventional arc fusion splicing triggers uncontrolled viscous collapse of fragile silica capillaries above 1600 °C, causing high insertion losses (IL), strong Fresnel back-reflections (return loss, RL≈17 dB), and parasitic higher-order mode (HOM) excitation. This study presents a physics-based in silico digital twin framework for automated synthesis and multiobjective optimization of SSMF–HCF interconnections. The methodology couples finite element modeling of creeping Stokes flow with Cahn–Hilliard phase fields and Vogel–Fulcher–Tammann viscosity scaling, finite-difference wave propagation using equivalent step-index (ESI) homogenization, paraxial geometric-slope ABCD ray-transfer propagation, and variance-based Sobol and Monte Carlo tolerance modeling. A three-objective Non-dominated Sorting Genetic Algorithm II (NSGA-II) simultaneously optimizes IL, RL, and mode power ratio (MPR) across hybrid topologies combining adiabatic tapering, graded-index (GRIN) microlenses, and angled physical contact (APC) cleaving. Numerical verification confirms mathematical viscous time-scaling invariance under idealized 2D isothermal creeping flow (with a root mean square error of RMSE=7.51×10−15 for a tenfold viscosity ratio), benchmarks ESI against Marcatili–Schmeltzer and physical-contrast finite-difference models (field overlaps 0.704–0.827, corresponding to 0.78–1.52 dB systematic IL underestimation on Config 05), and evaluates morphological agreement via 650 nm visual fault locator (VFL) profiling on a perturbed joint (Pearson rP=0.411, harmonic cosine similarity 0.570) alongside 1550 nm cross-literature comparisons; direct experimental IL and RL measurements at 1550 nm are not yet available in this study. Across photonic bandgap (PBF5B), single-ring antiresonant (AF6G1), and nested antiresonant (AF5C3) fibers, the hybrid architecture yields IL=0.02 dB, RL=48.80 dB, and ΔMPR=+24.76 dB for PBF5B (94.1% standard/100.0% active-alignment yield), and IL=0.02 dB, RL=49.85 dB, and ΔMPR=+33.66 dB for AF6G1 (100.0% yield). For large-core AF5C3, unclipped unweighted Pareto-compromise selection is distorted by non-adiabatic penalty outliers (IL=33.41 dB, RL=49.86 dB; 0.0% baseline yield, 0/1000, 95% Wilson CI [0.0%,0.4%]), whereas feasible-front application-weighted selection achieves IL=0.19 dB and RL=49.86 dB, elevating manufacturing yield to 100.0% (1000/1000, 95% Wilson CI [99.6%,100.0%]) under both standard and active-alignment tolerances (with multi-seed repeatability averaging 84.1%±21.0% standard yield).",
+    "url": "https://doi.org/10.3390/photonics13121215",
+    "source": "Photonics",
+    "published": "2026-12-21T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 3
+  },
+  {
+    "id": "doi:10.21203/rs.3.rs-12112703/v1",
+    "doi": "10.21203/rs.3.rs-12112703/v1",
+    "arxiv_id": "",
+    "title": "A Robotic Simulation Sandbox for Long-Horizon Manipulation: Gated Memory, Skill Evolution, and a Multiphysics Data Loop",
+    "authors": [
+      "Yu Huang",
+      "Yue Chen"
+    ],
+    "abstract": "Abstract Simulation provides both training data and a workspace for diagnosing failures and developing manipulation skills. Yet inconsistent state semantics across reconstruction, task orchestration, and skill updates can prevent local successes from producing reliable long-horizon behavior. This paper presents an evidence-centered simulation sandbox that connects real-to-simulation reconstruction, robot-use agents, gated memory, skill evolution, and policy distillation through coupled data and skill loops. Explicit skill contracts distinguish execution termination, progress commitment, and version release. A three-valued gate combines data validity, physical conditions, and visual confirmation; a dependency graph tracks the validity of verified milestones; and paired non-inferiority testing on independent confirmation data governs candidate release. The analysis characterizes the effects of unknown verdicts and completion base rates, correlated verification errors, and cumulative false-commitment risk across bounded decision opportunities. A conceptual precision-insertion case connects positional error budgets, simplified tilt geometry, contact control, and bounded recovery. Together, these elements provide a design methodology linking state representation, verified execution, and experience reuse, supported by an evaluation protocol covering ablations, distribution shifts, resource costs, and physical transfer.",
+    "url": "https://doi.org/10.21203/rs.3.rs-12112703/v1",
+    "source": "Crossref",
+    "published": "2026-12-16T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 3
+  },
+  {
+    "id": "doi:10.1016/j.pnucene.2026.106666",
+    "doi": "10.1016/j.pnucene.2026.106666",
+    "arxiv_id": "",
+    "title": "Research on continuous-energy nuclear data assimilation methods and its application on China Experimental Fast Reactor (CEFR)",
+    "authors": [
+      "Qingming He",
+      "Jinlong Huang",
+      "Mohan Wang",
+      "Liangzhi Cao",
+      "Hongchun Wu"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.pnucene.2026.106666",
+    "source": "Progress in Nuclear Energy",
+    "published": "2027-01-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 4
+  },
+  {
+    "id": "doi:10.1016/j.ress.2026.113126",
+    "doi": "10.1016/j.ress.2026.113126",
+    "arxiv_id": "",
+    "title": "Hyper-reduction-based data assimilation for nuclear reactor core flux monitoring under complex measurement scenarios: implementation and adaptive tuning",
+    "authors": [
+      "Chixu Luo",
+      "Sicheng Wang",
+      "Xiaojing Liu",
+      "Xiang Chai",
+      "Hui He",
+      "Tengfei Zhang"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.ress.2026.113126",
+    "source": "Reliability Engineering &amp; System Safety",
+    "published": "2027-01-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 4
+  },
+  {
+    "id": "doi:10.1016/j.anucene.2026.112759",
+    "doi": "10.1016/j.anucene.2026.112759",
+    "arxiv_id": "",
+    "title": "Neutronic assessment of reactivity control strategies in fast-spectrum Dual Fluid Reactor",
+    "authors": [
+      "Jakub Sierchuła"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.anucene.2026.112759",
+    "source": "Annals of Nuclear Energy",
+    "published": "2027-01-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 4
+  },
+  {
+    "id": "doi:10.1016/j.enconman.2026.122250",
+    "doi": "10.1016/j.enconman.2026.122250",
+    "arxiv_id": "",
+    "title": "Metal foam flow field in solid oxide electrolysis cells coupled with methane oxidation: A 3D fully coupled multiphysics analysis",
+    "authors": [
+      "Huadong Qi",
+      "Yongcheng Tong",
+      "Yuxin Zhou",
+      "Yawei Su",
+      "Zhongliang Zhan"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.enconman.2026.122250",
+    "source": "Energy Conversion and Management",
+    "published": "2027-01-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 3
+  },
+  {
+    "id": "doi:10.1016/j.engfracmech.2026.112840",
+    "doi": "10.1016/j.engfracmech.2026.112840",
+    "arxiv_id": "",
+    "title": "Distinguishing crack growth from strain-induced electrical conductivity variations in direct current potential drop measurements through coupled multiphysics simulations",
+    "authors": [
+      "R. Rodríguez-Aparicio",
+      "I.I. Cuesta",
+      "J.M. Alegre",
+      "A. Díaz"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.engfracmech.2026.112840",
+    "source": "Engineering Fracture Mechanics",
+    "published": "2027-01-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 3
+  },
+  {
+    "id": "doi:10.1016/j.anucene.2026.112814",
+    "doi": "10.1016/j.anucene.2026.112814",
+    "arxiv_id": "",
+    "title": "Multiphysics coupled thermal-to-electric performance analysis of a Stirling-type heat pipe reactor system",
+    "authors": [
+      "Aoguang Wu",
+      "Weixiang Wang",
+      "Kefan Zhang",
+      "Xiao Luo",
+      "Hongli Chen"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.anucene.2026.112814",
+    "source": "Annals of Nuclear Energy",
+    "published": "2027-02-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 5
+  },
+  {
+    "id": "doi:10.1016/j.fuel.2026.140054",
+    "doi": "10.1016/j.fuel.2026.140054",
+    "arxiv_id": "",
+    "title": "Multiphysics coupled simulation of spontaneous combustion hazard zones in goaf based on three-dimensional void fraction reconstruction",
+    "authors": [
+      "Hao Lu",
+      "Bo Tan",
+      "Saiyi Gao",
+      "Zhenrong Li",
+      "Shanqi Wang",
+      "Kuan Yang",
+      "Yu Wang",
+      "Xiyang Fang"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.fuel.2026.140054",
+    "source": "Fuel",
+    "published": "2027-01-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 3
+  },
+  {
+    "id": "doi:10.1080/10589759.2026.2774339",
+    "doi": "10.1080/10589759.2026.2774339",
+    "arxiv_id": "",
+    "title": "Nonlinear detection and multiphysics simulation of stress-corrosion coupled damage in steel structures",
+    "authors": [
+      "Jie Zhang",
+      "Lin Shi",
+      "Huijun Du",
+      "Jinfeng Jiao",
+      "Pengcheng Chen",
+      "Guoyun Lu"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1080/10589759.2026.2774339",
+    "source": "Nondestructive Testing and Evaluation",
+    "published": "2026-12-08T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 3
+  },
+  {
+    "id": "doi:10.1016/j.ijthermalsci.2026.111534",
+    "doi": "10.1016/j.ijthermalsci.2026.111534",
+    "arxiv_id": "",
+    "title": "Three-dimensional multiphysics coupled analysis for large recession ablation of blunt bodies",
+    "authors": [
+      "HaiLong Wu",
+      "HaiTao Han",
+      "WenJun Liu",
+      "XueJun Zhang",
+      "DaiYing Deng",
+      "KeTian Shi",
+      "PengHui Su",
+      "XiaoGuang Luo"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111534",
+    "source": "International Journal of Thermal Sciences",
+    "published": "2027-04-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 3
+  },
+  {
+    "id": "doi:10.1016/j.ymssp.2026.115435",
+    "doi": "10.1016/j.ymssp.2026.115435",
+    "arxiv_id": "",
+    "title": "Multiphysics coupled analysis and reliability-aware acoustic–vibration Mamba–MoE fusion for fine-grained leakage-aperture identification in buried water pipelines",
+    "authors": [
+      "Qi-wen Tian",
+      "Miao Liu",
+      "Hui-qing Lan"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.ymssp.2026.115435",
+    "source": "Mechanical Systems and Signal Processing",
+    "published": "2027-01-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 3
+  },
+  {
+    "id": "doi:10.1016/j.ijhydene.2026.159245",
+    "doi": "10.1016/j.ijhydene.2026.159245",
+    "arxiv_id": "",
+    "title": "Coupled Multiphysics Modeling of Hydrogen-Rich Direct-Reduction Shaft Furnaces with Bayesian Optimization of Furnace-Specific Parameters",
+    "authors": [
+      "Kejiang Li",
+      "Zeng Liang",
+      "Chunhe Jiang",
+      "Naveed Naqvi",
+      "Alberto N. Conejo",
+      "Jianliang Zhang"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.ijhydene.2026.159245",
+    "source": "International Journal of Hydrogen Energy",
+    "published": "2027-01-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 3
+  },
+  {
+    "id": "doi:10.1016/j.ast.2026.113954",
+    "doi": "10.1016/j.ast.2026.113954",
+    "arxiv_id": "",
+    "title": "Multiphysics-coupled digital twin modeling and virtual-real consistency updating method for aerospace electromechanical servo mechanisms",
+    "authors": [
+      "Zeming Zhang",
+      "Chuanyang Li",
+      "Changhua Hu",
+      "Jianhui Hu",
+      "Mingzhe Leng",
+      "Xinyi Wan",
+      "Puhui Wang",
+      "Yuanlong Pang"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.ast.2026.113954",
+    "source": "Aerospace Science and Technology",
+    "published": "2027-01-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 3
+  },
+  {
+    "id": "doi:10.1016/j.foodchem.2026.151850",
+    "doi": "10.1016/j.foodchem.2026.151850",
+    "arxiv_id": "",
+    "title": "Multiphysics analysis of ultrasound-assisted frying in surimi balls: coupled heat transfer, moisture migration, pore evolution and oil uptake",
+    "authors": [
+      "Shuaiqian Wang",
+      "Xin Liu",
+      "Jing Yu",
+      "Zengyan Yu",
+      "Tianyu Gu",
+      "Hang Zhao",
+      "Haoxuan Zheng",
+      "Yong Xue",
+      "Changhu Xue"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.foodchem.2026.151850",
+    "source": "Food Chemistry",
+    "published": "2027-02-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 3
+  },
+  {
+    "id": "doi:10.1016/j.nxmate.2026.104029",
+    "doi": "10.1016/j.nxmate.2026.104029",
+    "arxiv_id": "",
+    "title": "Multiphysics-guided design of black phosphorus–carbon anodes through coupled transport, alloying, and chemo-mechanical evolution",
+    "authors": [
+      "Suleiman Ibrahim Shelash",
+      "Asokan Vasudevan",
+      "Rashed Abu Hammour",
+      "M.M. Rekha",
+      "Subhashree Ray",
+      "Mohit Sahni",
+      "Sanjeev Kumar",
+      "Faiz Mahmood",
+      "Rimsha Nazeer",
+      "Naser Aslanian"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.nxmate.2026.104029",
+    "source": "Next Materials",
+    "published": "2027-01-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 3
+  },
+  {
+    "id": "doi:10.1016/j.fuel.2026.140598",
+    "doi": "10.1016/j.fuel.2026.140598",
+    "arxiv_id": "",
+    "title": "Gas chamber expansion mechanisms during multi-component thermal fluid injection in heavy oil reservoirs: a multiphysics coupled numerical simulation study",
+    "authors": [
+      "Li You",
+      "Hui-Qing Liu",
+      "Ying-Xian Liu",
+      "Xiao-Hu Dong",
+      "Li-Jun Zhang",
+      "Bin-Hai Jiao",
+      "Hao Zhang",
+      "Yi-Fan Zhang"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.fuel.2026.140598",
+    "source": "Fuel",
+    "published": "2027-02-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 3
+  },
+  {
+    "id": "doi:10.1016/j.fuel.2026.141692",
+    "doi": "10.1016/j.fuel.2026.141692",
+    "arxiv_id": "",
+    "title": "Coupled design of a bamboo-shaped cathode flow field and hybrid-porosity gas diffusion layer for enhanced performance and multiphysics transport in open-cathode PEMFCs",
+    "authors": [
+      "Kai-Qi Zhu",
+      "Xu Tong",
+      "Yi-Feng Wang",
+      "Ben-Xi Zhang",
+      "Shao-Fei Zheng",
+      "Xiao-Dong Wang"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.fuel.2026.141692",
+    "source": "Fuel",
+    "published": "2027-03-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 3
+  },
+  {
+    "id": "doi:10.1016/j.ijsolstr.2026.114480",
+    "doi": "10.1016/j.ijsolstr.2026.114480",
+    "arxiv_id": "",
+    "title": "A multiphysics phase field model for coupled diffusion–deformation–fracture in multiphase electrodes based on two-scale asymptotic analysis",
+    "authors": [
+      "Yifei Nan",
+      "Heliang You",
+      "Yi Sun",
+      "Zhiqiang Yang",
+      "Shuai Ma",
+      "Wei Guan",
+      "Junzhi Cui"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.ijsolstr.2026.114480",
+    "source": "International Journal of Solids and Structures",
+    "published": "2027-03-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:33:44.937326+00:00",
+    "score": 3
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "arxiv_queries": [
+    "(all:\"data assimilation\" AND all:\"variational\")",
+    "(all:\"Newton Krylov\" AND all:\"adjoint\")",
+    "(all:\"multiphysics\" AND all:\"adjoint\")",
+    "(all:\"reactor\" AND all:\"data assimilation\")",
+    "(all:\"coupled\" AND all:\"4D-Var\")"
+  ],
+  "crossref_queries": [
+    "incremental four dimensional variational data assimilation",
+    "Newton Krylov multiphysics adjoint",
+    "nuclear reactor variational data assimilation",
+    "coupled multiphysics inverse problem"
+  ],
+  "min_score": 3,
+  "days_back": 21,
+  "max_per_query": 35
+}

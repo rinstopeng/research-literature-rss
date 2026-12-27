@@ -1,5 +1,28 @@
 [
   {
+    "id": "doi:10.1016/j.compositesb.2026.114337",
+    "doi": "10.1016/j.compositesb.2026.114337",
+    "arxiv_id": "",
+    "title": "A mechanism-driven two-stage degradation model and multiphysics-coupled finite element framework for CFRP composites under long-term hygrothermal aging",
+    "authors": [
+      "Yueming Zhou",
+      "Chao Yang",
+      "Jian Zhang",
+      "Lijun Wang",
+      "Bin Yang",
+      "Zhiyong Zhao",
+      "Aiqing Ni",
+      "Jihui Wang"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.compositesb.2026.114337",
+    "source": "Composites Part B: Engineering",
+    "published": "2027-01-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-27T04:44:01.697649+00:00",
+    "score": 3
+  },
+  {
     "id": "doi:10.5194/egusphere-2026-6849",
     "doi": "10.5194/egusphere-2026-6849",
     "arxiv_id": "",

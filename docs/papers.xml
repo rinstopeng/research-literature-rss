@@ -5,7 +5,15 @@
     <link>https://rinstopeng.github.io/research-literature-rss/</link>
     <description>Daily metadata discovery; relevance is automatically screened, not peer-reviewed.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 04:38:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:46:08 +0000</lastBuildDate>
+    <item>
+      <title>A mechanism-driven two-stage degradation model and multiphysics-coupled finite element framework for CFRP composites under long-term hygrothermal aging</title>
+      <link>https://doi.org/10.1016/j.compositesb.2026.114337</link>
+      <guid isPermaLink="false">doi:10.1016/j.compositesb.2026.114337</guid>
+      <pubDate>Sun, 27 Dec 2026 04:44:01 +0000</pubDate>
+      <description>
+Source: Composites Part B: Engineering; DOI: 10.1016/j.compositesb.2026.114337</description>
+    </item>
     <item>
       <title>MARINADE v1.0.0: Variational data assimilation and parameter estimation of biogeochemical models with the framework for MARINe Auto-Differentiable Ecosystem models</title>
       <link>https://doi.org/10.5194/egusphere-2026-6849</link>

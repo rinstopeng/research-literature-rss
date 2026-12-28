@@ -1,5 +1,107 @@
 [
   {
+    "id": "arxiv:2612.20214",
+    "arxiv_id": "2612.20214",
+    "doi": "",
+    "title": "Sensitivity of wall-pressure sensors in separated flow over a cone flare at Mach 6",
+    "authors": [
+      "Curtis Haas",
+      "Tamer A. Zaki"
+    ],
+    "abstract": "Wall-pressure sensors are widely adopted to measure boundary-layer disturbances in hypersonic flows. In addition to providing local information, the sensor signal can also1 be adopted in data assimilation to predict the upstream disturbances. This utility relies on the spatio-temporal domain of dependence of the sensor. We use adjoint-variational methods to develop a theoretical framework for sensor sensitivity to upstream disturbances in terms of the spatial support and frequency content, and apply it to a Mach 6 flow over a cone-flare geometry with flare-induced separation and reattachment shocks. Sensors in the upstream attached boundary layer are found to be highly effective at capturing Mack's second-mode instability, while sensors placed within the separation bubble have additional sensitivity to low-frequency disturbances that go undetected by upstream sensors and are thus necessary for accurate flow reconstruction. The extent of the separation bubble has a significant effect on the sensitivity of sensors placed within separation. The separation and reattachment shocks are found to modify which free-stream modes (acoustic, entropic, vortical) can be detected by sensors placed downstream of the shocks, further altering the sensitivity relative to sensors placed in the upstream attached flow. We also identify localized regions of low sensitivity within the separation bubble, where sensors fail to detect disturbances at specific frequencies. These regions are connected to the excitation of higher acoustic modes within the separation bubble in the forward dynamics. These results demonstrate the utility of this framework for quantifying sensor observability, with direct implications for experimental sensor placement and data assimilation.",
+    "url": "https://arxiv.org/abs/2612.20214",
+    "source": "arXiv",
+    "published": "2026-12-12T20:03:56+00:00",
+    "updated": "2026-12-12T20:03:56+00:00",
+    "discovered": "2026-12-28T06:38:24.016721+00:00",
+    "score": 4
+  },
+  {
+    "id": "arxiv:2612.18269",
+    "arxiv_id": "2612.18269",
+    "doi": "",
+    "title": "Automatic adjoints from a differentiable general circulation model enable global 4D-Var assimilation",
+    "authors": [
+      "Sencan Sun",
+      "Hongkai Guo",
+      "Wenhao Dong",
+      "Yanluan Lin"
+    ],
+    "abstract": "Forecasting and state estimation are two halves of one problem: a model that predicts the future should also be able to infer its state from observations. Four-dimensional variational data assimilation (4D-Var), the backbone of leading operational forecasting systems, embodies this ideal, but depends on a hand-coded adjoint model that must be re-derived whenever the model dynamics and physics representation change. Here we present PlaSTiC, a physics-based general circulation model in PyTorch that is differentiable end to end: a spectral dynamical core coupled to surface-flux, turbulence, radiation, convection, land and ocean components, with its adjoint generated automatically by reverse-mode differentiation rather than derived by hand. In a six-month global observing-system simulation experiment, PlaSTiC 4D-Var outperformed two widely used methods, 4D-LETKF and 3D-FGAT, reducing analysis RMSE by 9.1-15.2% and 2.9-55.1% for key atmospheric variables, respectively. It also reconstructed diverse high-impact weather systems more faithfully than either alternative, and single-observation experiments yielded flow-dependent, dynamically coherent increments. These gains carried directly into forecasts, where PlaSTiC 4D-Var sustained lower biases than both established methods at every lead time. Differentiable programming thus facilitates the automatic generation of adjoint models, making 4D-Var easier to develop and maintain.",
+    "url": "https://arxiv.org/abs/2612.18269",
+    "source": "arXiv",
+    "published": "2026-12-11T10:15:20+00:00",
+    "updated": "2026-12-11T10:15:20+00:00",
+    "discovered": "2026-12-28T06:38:24.016721+00:00",
+    "score": 14
+  },
+  {
+    "id": "arxiv:2612.22107",
+    "arxiv_id": "2612.22107",
+    "doi": "",
+    "title": "Multiphysics Optimization for Magnetic Refrigeration -- Part 1: Coupled Model and Derivatives for the Active Magnetic Regenerator",
+    "authors": [
+      "Boian Balouchev",
+      "Yusuf T. Elbadry",
+      "Melina Merkel",
+      "Klaus Roppert",
+      "Oliver Weeger",
+      "Sebastian Schöps"
+    ],
+    "abstract": "Magnetic refrigeration is based on the magnetocaloric effect, which describes the temperature increase or decrease of a material upon magnetization or demagnetization. In practice, the magnetocaloric material is arranged as an active magnetic regenerator (AMR), an elongated porous structure through which a heat-exchange fluid flows. A rotating permanent magnet assembly produces a periodically changing magnetic field that drives the AMR. This work presents a multiphysics model which couples a magnetic simulation to an AMR simulation. It can be used to optimize the magnet geometry directly with respect to the machine's performance metrics, such as cooling power. The magnetic simulation uses isogeometric analysis, and explicitly accounts for the nonlinear magnetic properties of the AMRs and the rotation of the magnets. The AMR model is semi-discretized with finite volumes to yield a time-periodic ordinary differential equation. This is solved using the shooting method to efficiently obtain the steady state. Additionally, the adjoint method for time-periodic problems is used to compute the derivatives of the performance metrics with respect to the parameters of the magnet geometry. To make this possible, the magnetocaloric material data is formulated in a way which ensures sufficient differentiability, based on the mean-field model. The model is thoroughly verified, and its merits are demonstrated on a simple optimization example. Part 2 of this two-part contribution elaborates on the application of the multiphysics simulation to the multi-objective optimization of a magnetocaloric cooling device to obtain a practical design.",
+    "url": "https://arxiv.org/abs/2612.22107",
+    "source": "arXiv",
+    "published": "2026-12-14T12:19:07+00:00",
+    "updated": "2026-12-14T12:19:07+00:00",
+    "discovered": "2026-12-28T06:38:24.016721+00:00",
+    "score": 5
+  },
+  {
+    "id": "arxiv:2612.11261",
+    "arxiv_id": "2612.11261",
+    "doi": "",
+    "title": "A differentiable, coupled finite-strain homogenisation framework for magnetorheological elastomer composites",
+    "authors": [
+      "Pantea Afshari",
+      "Sanghamitra Sethi",
+      "Asa Hilton Barber",
+      "Sathiskumar Anusuya Ponnusami"
+    ],
+    "abstract": "Magnetorheological elastomers (MREs) combine the flexibility of an elastomeric matrix with magnetic functionality arising from embedded magnetisable particles. Predicting their effective behaviour requires resolving the coupled mechanical and magnetic interactions within the microstructure, while multiscale simulations also require consistent loading sensitivities. This work brings both requirements together in a nonlinear differentiable finite-element framework for periodic MRE representative volume elements under plane-strain conditions. A staggered nonlinear solver computes the homogenised magneto-mechanical response, while a fully coupled adjoint formulation differentiates the converged equilibrium to recover the mechanical, magnetic and cross-coupling sensitivities. The forward response is verified against COMSOL Multiphysics under mechanical, magnetic and coupled loading, with median relative errors not exceeding 2.2% for the compared homogenised stress components. The sensitivities are cross-checked algebraically against direct differentiation and independently assessed using multilevel central finite differences. The finite-difference assessment shows that the estimates require a tighter nonlinear-solver tolerance to agree with the adjoint results, whereas the adjoint sensitivities remain stable across the tested tolerance range. The adjoint approach therefore offers two computational advantages over finite differences: it recovers the coupled tangent from a single converged state without repeated perturbed nonlinear solves, and it avoids the additional cost of tighter convergence needed for accurate finite-difference sensitivities. The framework thus combines verified nonlinear homogenised responses with stable, computationally efficient loading sensitivities, providing a basis for multiscale simulation, inverse loading analysis and derivative-enriched constitutive modelling.",
+    "url": "https://arxiv.org/abs/2612.11261",
+    "source": "arXiv",
+    "published": "2026-12-07T15:09:26+00:00",
+    "updated": "2026-12-07T15:09:26+00:00",
+    "discovered": "2026-12-28T06:38:24.016721+00:00",
+    "score": 5
+  },
+  {
+    "id": "doi:10.1002/qj.70375",
+    "doi": "10.1002/qj.70375",
+    "arxiv_id": "",
+    "title": "Improving short‐term solar radiation forecasts through three‐dimensional variational assimilation incorporating satellite humidity observations over the <scp>H</scp> exi <scp>C</scp> orridor, <scp>C</scp> hina",
+    "authors": [
+      "Wenjun Yan",
+      "Wen Zhao",
+      "Hongchang Dong",
+      "Yun Sun",
+      "Kan Yang",
+      "Qiang Zhang",
+      "Xia Shi",
+      "Yixuan Wang",
+      "Tianjiang Li",
+      "Chaoying Yan",
+      "Jiming Jin"
+    ],
+    "abstract": "Abstract Accurate short‐term forecasts of solar radiation are essential for photovoltaic power prediction in arid and semi‐arid regions. However, forecast errors remain large when cloud and moisture fields are poorly represented, especially in observation‐sparse regions such as the Hexi Corridor of northwestern China. To examine whether satellite humidity observations can improve short‐term solar radiation forecasts, three‐dimensional variational data assimilation experiments were conducted using the Weather Research and Forecasting model for Solar Power (WRF‐Solar) over the western Hexi Corridor during June 19–July 18, 2023. The simulations were driven by European Centre for Medium‐Range Weather Forecasts data. Three experiments were compared: a control experiment without data assimilation, an experiment assimilating conventional ground‐based surface and sounding observations, and an experiment assimilating both conventional observations and Fengyun‐3C (FY‐3C) microwave humidity sounder‐2 observations (GSS‐DA). The impacts were evaluated using thermodynamic profiles, midtropospheric moisture distributions, cloud‐related diagnostics, and short‐term global horizontal irradiance (GHI) forecasts. The results show that GSS‐DA produces an additional adjustment of the midtropospheric humidity field, including a coherent moistening response over the Hexi Corridor in the 700–400 hPa layer. For daytime GHI forecasts, GSS‐DA yields the lowest integrated root‐mean‐square error (RMSE) among the three experiments, decreasing from 190.68 to 186.41 W·m −2 . Although no RMSE reduction is found under clear‐sky conditions, GSS‐DA improves cloud‐affected GHI forecasts at nine of the 10 radiation sites, with a mean station RMSE improvement rate of 3.3% and a maximum improvement of about 8.2%. Cloud and hydrometeor diagnostics indicate that GSS‐DA increases simulated midtropospheric cloud fraction and enhances cloud and precipitation‐related hydrometeor contents under cloud‐affected conditions. These changes are physically consistent with stronger cloud‐related short‐wave attenuation and reduced GHI overestimation. The results suggest that assimilating satellite humidity observations provides a moderate but physically meaningful benefit for short‐term GHI forecasting, mainly by reducing cloud‐related positive solar radiation bias during the early forecast period.",
+    "url": "https://doi.org/10.1002/qj.70375",
+    "source": "Quarterly Journal of the Royal Meteorological Society",
+    "published": "2026-12-27T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-28T06:38:24.016721+00:00",
+    "score": 7
+  },
+  {
     "id": "doi:10.1016/j.compositesb.2026.114337",
     "doi": "10.1016/j.compositesb.2026.114337",
     "arxiv_id": "",

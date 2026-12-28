@@ -5,7 +5,47 @@
     <link>https://rinstopeng.github.io/research-literature-rss/</link>
     <description>Daily metadata discovery; relevance is automatically screened, not peer-reviewed.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 04:46:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:39:14 +0000</lastBuildDate>
+    <item>
+      <title>Sensitivity of wall-pressure sensors in separated flow over a cone flare at Mach 6</title>
+      <link>https://arxiv.org/abs/2612.20214</link>
+      <guid isPermaLink="false">arxiv:2612.20214</guid>
+      <pubDate>Mon, 28 Dec 2026 06:38:24 +0000</pubDate>
+      <description>Wall-pressure sensors are widely adopted to measure boundary-layer disturbances in hypersonic flows. In addition to providing local information, the sensor signal can also1 be adopted in data assimilation to predict the upstream disturbances. This utility relies on the spatio-temporal domain of dependence of the sensor. We use adjoint-variational methods to develop a theoretical framework for sensor sensitivity to upstream disturbances in terms of the spatial support and frequency content, and apply it to a Mach 6 flow over a cone-flare geometry with flare-induced separation and reattachment shocks. Sensors in the upstream attached boundary layer are found to be highly effective at capturing Mack's second-mode instability, while sensors placed within the separation bubble have additional sensitivity to low-frequency disturbances that go undetected by upstream sensors and are thus necessary for accurate flow reconstruction. The extent of the separation bubble has a significant effect on the sensitivity of sensors placed within separation. The separation and reattachment shocks are found to modify which free-stream modes (acoustic, entropic, vortical) can be detected by sensors place
+Source: arXiv; DOI: </description>
+    </item>
+    <item>
+      <title>Automatic adjoints from a differentiable general circulation model enable global 4D-Var assimilation</title>
+      <link>https://arxiv.org/abs/2612.18269</link>
+      <guid isPermaLink="false">arxiv:2612.18269</guid>
+      <pubDate>Mon, 28 Dec 2026 06:38:24 +0000</pubDate>
+      <description>Forecasting and state estimation are two halves of one problem: a model that predicts the future should also be able to infer its state from observations. Four-dimensional variational data assimilation (4D-Var), the backbone of leading operational forecasting systems, embodies this ideal, but depends on a hand-coded adjoint model that must be re-derived whenever the model dynamics and physics representation change. Here we present PlaSTiC, a physics-based general circulation model in PyTorch that is differentiable end to end: a spectral dynamical core coupled to surface-flux, turbulence, radiation, convection, land and ocean components, with its adjoint generated automatically by reverse-mode differentiation rather than derived by hand. In a six-month global observing-system simulation experiment, PlaSTiC 4D-Var outperformed two widely used methods, 4D-LETKF and 3D-FGAT, reducing analysis RMSE by 9.1-15.2% and 2.9-55.1% for key atmospheric variables, respectively. It also reconstructed diverse high-impact weather systems more faithfully than either alternative, and single-observation experiments yielded flow-dependent, dynamically coherent increments. These gains carried directly i
+Source: arXiv; DOI: </description>
+    </item>
+    <item>
+      <title>Multiphysics Optimization for Magnetic Refrigeration -- Part 1: Coupled Model and Derivatives for the Active Magnetic Regenerator</title>
+      <link>https://arxiv.org/abs/2612.22107</link>
+      <guid isPermaLink="false">arxiv:2612.22107</guid>
+      <pubDate>Mon, 28 Dec 2026 06:38:24 +0000</pubDate>
+      <description>Magnetic refrigeration is based on the magnetocaloric effect, which describes the temperature increase or decrease of a material upon magnetization or demagnetization. In practice, the magnetocaloric material is arranged as an active magnetic regenerator (AMR), an elongated porous structure through which a heat-exchange fluid flows. A rotating permanent magnet assembly produces a periodically changing magnetic field that drives the AMR. This work presents a multiphysics model which couples a magnetic simulation to an AMR simulation. It can be used to optimize the magnet geometry directly with respect to the machine's performance metrics, such as cooling power. The magnetic simulation uses isogeometric analysis, and explicitly accounts for the nonlinear magnetic properties of the AMRs and the rotation of the magnets. The AMR model is semi-discretized with finite volumes to yield a time-periodic ordinary differential equation. This is solved using the shooting method to efficiently obtain the steady state. Additionally, the adjoint method for time-periodic problems is used to compute the derivatives of the performance metrics with respect to the parameters of the magnet geometry. To 
+Source: arXiv; DOI: </description>
+    </item>
+    <item>
+      <title>A differentiable, coupled finite-strain homogenisation framework for magnetorheological elastomer composites</title>
+      <link>https://arxiv.org/abs/2612.11261</link>
+      <guid isPermaLink="false">arxiv:2612.11261</guid>
+      <pubDate>Mon, 28 Dec 2026 06:38:24 +0000</pubDate>
+      <description>Magnetorheological elastomers (MREs) combine the flexibility of an elastomeric matrix with magnetic functionality arising from embedded magnetisable particles. Predicting their effective behaviour requires resolving the coupled mechanical and magnetic interactions within the microstructure, while multiscale simulations also require consistent loading sensitivities. This work brings both requirements together in a nonlinear differentiable finite-element framework for periodic MRE representative volume elements under plane-strain conditions. A staggered nonlinear solver computes the homogenised magneto-mechanical response, while a fully coupled adjoint formulation differentiates the converged equilibrium to recover the mechanical, magnetic and cross-coupling sensitivities. The forward response is verified against COMSOL Multiphysics under mechanical, magnetic and coupled loading, with median relative errors not exceeding 2.2% for the compared homogenised stress components. The sensitivities are cross-checked algebraically against direct differentiation and independently assessed using multilevel central finite differences. The finite-difference assessment shows that the estimates req
+Source: arXiv; DOI: </description>
+    </item>
+    <item>
+      <title>Improving short‐term solar radiation forecasts through three‐dimensional variational assimilation incorporating satellite humidity observations over the &lt;scp&gt;H&lt;/scp&gt; exi &lt;scp&gt;C&lt;/scp&gt; orridor, &lt;scp&gt;C&lt;/scp&gt; hina</title>
+      <link>https://doi.org/10.1002/qj.70375</link>
+      <guid isPermaLink="false">doi:10.1002/qj.70375</guid>
+      <pubDate>Mon, 28 Dec 2026 06:38:24 +0000</pubDate>
+      <description>Abstract Accurate short‐term forecasts of solar radiation are essential for photovoltaic power prediction in arid and semi‐arid regions. However, forecast errors remain large when cloud and moisture fields are poorly represented, especially in observation‐sparse regions such as the Hexi Corridor of northwestern China. To examine whether satellite humidity observations can improve short‐term solar radiation forecasts, three‐dimensional variational data assimilation experiments were conducted using the Weather Research and Forecasting model for Solar Power (WRF‐Solar) over the western Hexi Corridor during June 19–July 18, 2023. The simulations were driven by European Centre for Medium‐Range Weather Forecasts data. Three experiments were compared: a control experiment without data assimilation, an experiment assimilating conventional ground‐based surface and sounding observations, and an experiment assimilating both conventional observations and Fengyun‐3C (FY‐3C) microwave humidity sounder‐2 observations (GSS‐DA). The impacts were evaluated using thermodynamic profiles, midtropospheric moisture distributions, cloud‐related diagnostics, and short‐term global horizontal irradiance (GHI
+Source: Quarterly Journal of the Royal Meteorological Society; DOI: 10.1002/qj.70375</description>
+    </item>
     <item>
       <title>A mechanism-driven two-stage degradation model and multiphysics-coupled finite element framework for CFRP composites under long-term hygrothermal aging</title>
       <link>https://doi.org/10.1016/j.compositesb.2026.114337</link>

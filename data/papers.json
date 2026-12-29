@@ -1,5 +1,26 @@
 [
   {
+    "id": "doi:10.1016/j.jmatprotec.2026.119634",
+    "doi": "10.1016/j.jmatprotec.2026.119634",
+    "arxiv_id": "",
+    "title": "Revealing the coupled evolution of grains and gas pores in aluminum alloys during wire-arc additive manufacturing: A multiphysics-based multiphase-field study",
+    "authors": [
+      "Xuanhe Tian",
+      "Xin Zhang",
+      "Min Yang",
+      "Xinxin Sun",
+      "Mei Zhan",
+      "Hongwei Li"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.jmatprotec.2026.119634",
+    "source": "Journal of Materials Processing Technology",
+    "published": "2027-02-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2026-12-29T07:09:52.128472+00:00",
+    "score": 3
+  },
+  {
     "id": "arxiv:2612.20214",
     "arxiv_id": "2612.20214",
     "doi": "",

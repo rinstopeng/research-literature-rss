@@ -1,5 +1,21 @@
 [
   {
+    "id": "doi:10.21203/rs.3.rs-12167671/v1",
+    "doi": "10.21203/rs.3.rs-12167671/v1",
+    "arxiv_id": "",
+    "title": "Mechanistic Transport Decomposition, Safe Operating Area Mapping, and Programmable Protocols for Dissolving Microneedle–Assisted Iontophoresis of Sumatriptan: A Coupled Multiphysics–Pharmacokinetic Study",
+    "authors": [
+      "Khanh Nguyen Duc"
+    ],
+    "abstract": "Abstract Rapid, pain-free transdermal delivery of hydrophilic anti-migraine drugs such as sumatriptan remains constrained by the high electrical impedance of the stratum corneum (SC), which compels conventional intact-skin iontophoretic patches to operate at elevated voltages associated with localized erythema and thermal burns. Here, a bidirectionally coupled two-dimensional axisymmetric multiphysics and two-compartment systemic pharmacokinetic (PK) model is developed in COMSOL Multiphysics to resolve electric currents, Pennes bioheat transfer, first-order polymer dissolution, Nernst–Planck–electroosmosis transport, and plasma disposition across a 1600-needle dissolving microneedle (MN) array (A_patch = 4.0 cm²). By physically shunting the resistive 20 µm SC, dissolving MNs lower steady patch driving voltage by 100.8-fold (from 2.52 V to 0.025 V at 0.25 mA cm⁻²) while maintaining negligible skin heating (ΔT_skin,max &lt; 0.001 K) and accelerating therapeutic onset (10 ng mL⁻¹) by 42.3% (19.0 vs. 33.0 min). Mechanistic transport decomposition demonstrates that passive MN diffusion supplies 78.2% (8.26 mg) of the 4-h absorbed dose (10.57 mg; 110.9-fold above passive intact skin), whereas electroosmosis (18.0%, 1.90 mg) provides 82.4% of the net iontophoretic gain and outweighs electromigration (3.8%, 0.41 mg) by 4.67× because SC bypassing collapses the axial electric field while concentrating current density within the dissolving microchannel. Current-density sweeps identify hydrogel backing depletion saturation above 0.35 mA cm⁻² (+0.34% absorbed dose gain from 0.40 to 0.50 mA cm⁻² while tip current crowding escalates linearly to 11.26 mA cm⁻²). Mapping a 20-point Transdermal Safe Operating Area (T-SOA; L_MN = 200–800 µm, j_app = 0–0.50 mA cm⁻²) confirms 100% systemic safety compliance (C_max ≤ 48.4 ng mL⁻¹ &lt; 70 ng mL⁻¹; V_peak ≤ 95.3 mV), reveals 20.5% higher tip current crowding in shorter needles (12.89 vs. 10.70 mA cm⁻²), and identifies a balanced operating point at (600 µm, 0.20 mA cm⁻²). Front-loaded programmable waveforms—Bolus–Basal (P2) and Early 60-min Push (P4)—strictly outperform continuous DC across every clinical PK metric while cutting total electrical charge by 40.0% and 58.5% and raising delivery efficiency by 1.70× and 2.44×, respectively. Dual-endpoint ±30% sensitivity analysis proves local–systemic mechanistic decoupling and verifies 100% clinical safety (C_max ≤ 56.6 ng mL⁻¹) across all 13 inter-patient phenotypes.",
+    "url": "https://doi.org/10.21203/rs.3.rs-12167671/v1",
+    "source": "Crossref",
+    "published": "2027-01-01T00:00:00+00:00",
+    "updated": "",
+    "discovered": "2027-01-02T06:19:59.128464+00:00",
+    "score": 3
+  },
+  {
     "id": "doi:10.1016/j.egyr.2026.110067",
     "doi": "10.1016/j.egyr.2026.110067",
     "arxiv_id": "",

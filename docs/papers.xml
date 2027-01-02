@@ -5,7 +5,15 @@
     <link>https://rinstopeng.github.io/research-literature-rss/</link>
     <description>Daily metadata discovery; relevance is automatically screened, not peer-reviewed.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:57:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:20:26 +0000</lastBuildDate>
+    <item>
+      <title>Mechanistic Transport Decomposition, Safe Operating Area Mapping, and Programmable Protocols for Dissolving Microneedle–Assisted Iontophoresis of Sumatriptan: A Coupled Multiphysics–Pharmacokinetic Study</title>
+      <link>https://doi.org/10.21203/rs.3.rs-12167671/v1</link>
+      <guid isPermaLink="false">doi:10.21203/rs.3.rs-12167671/v1</guid>
+      <pubDate>Sat, 02 Jan 2027 06:19:59 +0000</pubDate>
+      <description>Abstract Rapid, pain-free transdermal delivery of hydrophilic anti-migraine drugs such as sumatriptan remains constrained by the high electrical impedance of the stratum corneum (SC), which compels conventional intact-skin iontophoretic patches to operate at elevated voltages associated with localized erythema and thermal burns. Here, a bidirectionally coupled two-dimensional axisymmetric multiphysics and two-compartment systemic pharmacokinetic (PK) model is developed in COMSOL Multiphysics to resolve electric currents, Pennes bioheat transfer, first-order polymer dissolution, Nernst–Planck–electroosmosis transport, and plasma disposition across a 1600-needle dissolving microneedle (MN) array (A_patch = 4.0 cm²). By physically shunting the resistive 20 µm SC, dissolving MNs lower steady patch driving voltage by 100.8-fold (from 2.52 V to 0.025 V at 0.25 mA cm⁻²) while maintaining negligible skin heating (ΔT_skin,max &amp;lt; 0.001 K) and accelerating therapeutic onset (10 ng mL⁻¹) by 42.3% (19.0 vs. 33.0 min). Mechanistic transport decomposition demonstrates that passive MN diffusion supplies 78.2% (8.26 mg) of the 4-h absorbed dose (10.57 mg; 110.9-fold above passive intact skin), wh
+Source: Crossref; DOI: 10.21203/rs.3.rs-12167671/v1</description>
+    </item>
     <item>
       <title>Thermal runaway risk in cylindrical LFP cells under SOH degradation: A coupled multiphysics analysis of geometry scaling and lithium plating</title>
       <link>https://doi.org/10.1016/j.egyr.2026.110067</link>

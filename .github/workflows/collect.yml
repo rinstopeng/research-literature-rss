@@ -4,10 +4,11 @@ on:
     - cron: '17 0 * * *'
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
-      - 'reports/**/*.md'
       - 'config/**'
-      - 'scripts/**'
+      - 'scripts/collect.py'
+      - 'requirements-daily.txt'
       - '.github/workflows/collect.yml'
 permissions:
   contents: write
@@ -16,21 +17,25 @@ concurrency:
   cancel-in-progress: false
 jobs:
   collect:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
           cache: pip
-      - run: pip install -r requirements.txt
+          cache-dependency-path: requirements-daily.txt
+      - run: pip install -r requirements-daily.txt
       - run: python scripts/collect.py
-      - run: python scripts/build_feeds.py
+      - run: python scripts/build_feeds.py --papers-only
       - name: Commit updated database and RSS
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/papers.json docs/papers.xml docs/reports.xml
+          git add data/papers.json docs/papers.xml
           if ! git diff --cached --quiet; then
             git commit -m "Update literature index and RSS feeds"
             git push
